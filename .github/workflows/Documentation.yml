@@ -17,4 +17,4 @@ jobs:
         (github.event.action != 'labeled' ||
          github.event.label.name == 'run documentation' ||
          github.event.label.name == 'documentation push preview'))
-    uses: control-toolbox/CTActions/.github/workflows/documentation.yml@main
+    uses: control-toolbox/CTActions/.github/workflows/documentation.yml@docs-fetch-tags
