@@ -1,0 +1,7 @@
+name = "Applications"
+uuid = "c5846e04-3b58-4c97-b104-fae32c6542db"
+version = "0.1.0"
+authors = ["control-toolbox"]
+
+[compat]
+julia = "1.10"

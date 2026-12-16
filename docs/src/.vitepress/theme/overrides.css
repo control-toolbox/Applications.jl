@@ -1,0 +1,50 @@
+/* Override default DocumenterVitepress styles here.
+   This file is loaded after style.css, so rules here take precedence. */
+
+/* Home hero without a logo: the title/subtitle/tagline block spans the full
+   container width instead of the two-thirds column VitePress leaves for the
+   (absent) image. */
+@media (min-width: 960px) {
+  .VPHero:not(.has-image) .main {
+    width: 100%;
+  }
+}
+
+.VPHero:not(.has-image) .name,
+.VPHero:not(.has-image) .text,
+.VPHero:not(.has-image) .tagline {
+  max-width: none;
+}
+
+/* ── Applications gallery (components/ApplicationsGallery.vue): search and filter.
+   The cards use the classes of the Tutorials.jl gallery, in style.css. ── */
+.app-filter { margin: 16px 0 8px; }
+.app-filter-line { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+.app-filter-line input {
+  flex: 1 1 240px;
+  padding: 8px 12px;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 8px;
+  background: var(--vp-c-bg-soft);
+  color: var(--vp-c-text-1);
+}
+.app-filter-line input:focus-visible { outline: 2px solid var(--vp-c-brand-1); }
+.app-count { font-size: 14px; color: var(--vp-c-text-2); }
+.app-clear { font-size: 14px; color: var(--vp-c-brand-1); cursor: pointer; }
+.app-tags { margin-top: 10px; }
+.app-tags summary { cursor: pointer; font-size: 14px; color: var(--vp-c-text-2); }
+.app-tag { cursor: pointer; border: 1px solid transparent; }
+.app-tag:hover { border-color: var(--vp-c-brand-1); }
+.app-tag--on { background: var(--vp-c-brand-soft); color: var(--vp-c-brand-1); border-color: var(--vp-c-brand-1); }
+.app-card-abbrev {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 40px;
+  font-weight: 600;
+  color: #476582;
+}
+/* a figure drawn on a dark background: fills the card, and is not inverted in dark mode */
+.tuto-card-thumb.app-card-dark { background: #000000; }
+.tuto-card-thumb.app-card-dark img { object-fit: cover; }
+.dark .tuto-card-thumb.app-card-dark { filter: none; }
