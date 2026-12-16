@@ -2,6 +2,8 @@
 // The applications as cards, by section, with a search box and a filter by tags. Same
 // cards as the gallery of Tutorials.jl (classes `tuto-*` of style.css). Data in
 // applications.ts. A card links to the site of its application, outside this one.
+// `target="_self"` is needed: without a target, the router of VitePress takes a link to
+// another site of control-toolbox.org for a page of this one, and shows its 404 page.
 import { computed, reactive, ref } from 'vue'
 import { withBase } from 'vitepress'
 import { sections, type Application } from './applications'
@@ -68,7 +70,7 @@ function clear() {
       <h3 class="tuto-section-title">{{ section.title }}</h3>
       <p class="tuto-section-blurb">{{ section.blurb }}</p>
       <div class="tuto-gallery">
-        <a v-for="a in section.applications" :key="a.id" class="tuto-card" :href="a.url">
+        <a v-for="a in section.applications" :key="a.id" class="tuto-card" :href="a.url" target="_self">
           <div v-if="a.image && !missing[a.id]" class="tuto-card-thumb" :class="{ 'app-card-dark': a.dark }">
             <img
               :src="withBase(`/gallery/${a.image}`)"
