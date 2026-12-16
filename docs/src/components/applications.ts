@@ -114,6 +114,15 @@ export const sections: Section[] = [
         tags: ['agronomy', 'nonsmooth', 'regularization', 'singular-control', 'shooting', 'continuation', 'direct'],
         image: 'irrigation.svg',
       },
+      {
+        id: 'coffee',
+        abbrev: 'Coffee',
+        title: 'Biological control of the coffee leaf rust',
+        url: 'https://control-toolbox.org/CoffeeLeafRust.jl',
+        summary: 'Biological treatment of a fungus of the coffee tree over several seasons, with jumps of the state between the seasons and an arc on the boundary of a state constraint.',
+        tags: ['agronomy', 'epidemiology', 'constrained', 'bang-bang', 'direct'],
+        image: 'coffee.svg',
+      },
     ],
   },
   {
