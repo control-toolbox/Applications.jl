@@ -24,7 +24,7 @@ export interface Section {
 export const sections: Section[] = [
   {
     title: 'Mechanics and aerospace',
-    blurb: 'Classical variational problems, and the transfer of a spacecraft between two orbits.',
+    blurb: 'Classical variational problems and shortest paths, the transfer of a spacecraft between two orbits, and the manoeuvres of a ship.',
     applications: [
       {
         id: 'cov',
@@ -45,11 +45,29 @@ export const sections: Section[] = [
         image: 'kepler.png',
         dark: true,
       },
+      {
+        id: 'ellipsoid',
+        abbrev: 'Ellipsoid',
+        title: 'Cut locus of an ellipsoid of revolution',
+        url: 'https://control-toolbox.org/Ellipsoid.jl',
+        summary: 'Shortest paths on an oblate ellipsoid, with the conjugate and cut loci of a point computed by continuation on the flow of the extremals.',
+        tags: ['calculus-of-variations', 'geometric-control', 'conjugate-points', 'continuation', 'direct'],
+        image: 'ellipsoid.svg',
+      },
+      {
+        id: 'navigation',
+        abbrev: 'Nav',
+        title: 'Minimum time manoeuvres of a ship towing streamers',
+        url: 'https://control-toolbox.org/MarineNavigation.jl',
+        summary: 'Minimum time manoeuvres, in a current, of a ship that tows long cables made of several segments, as in marine seismic exploration.',
+        tags: ['time-optimal', 'zermelo', 'singular-control', 'bang-bang', 'direct'],
+        image: 'navigation.svg',
+      },
     ],
   },
   {
     title: 'Life sciences and medicine',
-    blurb: 'Bacterial growth, gene networks, epidemics and medical imaging.',
+    blurb: 'Bacterial growth, gene networks, crops, epidemics and medical imaging.',
     applications: [
       {
         id: 'dbg',
@@ -86,6 +104,15 @@ export const sections: Section[] = [
         summary: 'Time-minimal control of ensembles of nuclear spins by radio-frequency pulses, with applications to contrast optimisation in MRI.',
         tags: ['medical-imaging', 'time-optimal', 'geometric-control', 'direct', 'shooting', 'bloch-equation'],
         image: 'mri.svg',
+      },
+      {
+        id: 'irrigation',
+        abbrev: 'Irrigation',
+        title: 'Crop irrigation under water scarcity',
+        url: 'https://control-toolbox.org/Irrigation.jl',
+        summary: 'Irrigation of a crop with a limited quota of water, with and without rain, and a singular arc at a corner of the dynamics, reached by smoothing and continuation.',
+        tags: ['agronomy', 'nonsmooth', 'regularization', 'singular-control', 'shooting', 'continuation', 'direct'],
+        image: 'irrigation.svg',
       },
     ],
   },
